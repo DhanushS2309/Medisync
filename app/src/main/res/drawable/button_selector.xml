@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Button when pressed -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#0056b3"/> <!-- Darker shade when pressed -->
+            <corners android:radius="24dp"/>
+        </shape>
+    </item>
+
+    <!-- Button when disabled -->
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="#B0BEC5"/> <!-- Gray color when disabled -->
+            <corners android:radius="24dp"/>
+        </shape>
+    </item>
+
+    <!-- Default button state -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#007BFF"/> <!-- Primary button color -->
+            <corners android:radius="24dp"/>
+        </shape>
+    </item>
+
+</selector>

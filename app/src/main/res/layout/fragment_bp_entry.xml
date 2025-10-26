@@ -1,0 +1,91 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/gradient_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:paddingTop="20dp"
+            android:paddingBottom="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20dp"
+            android:text="ENTER LAST 4 BP VALUES :"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/Bp1"
+            android:hint="BP1"
+            android:textColorHint="@color/gray"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:layout_width="90dp"
+            android:layout_height="40dp"
+            android:background="@color/white"
+            android:textColor="@color/black"
+            android:layout_margin="5dp"/>
+
+        <EditText
+            android:id="@+id/Bp2"
+            android:hint="BP2"
+            android:textColorHint="@color/gray"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:layout_width="90dp"
+            android:layout_height="40dp"
+            android:background="@color/white"
+            android:textColor="@color/black"
+            android:layout_margin="5dp"/>
+
+        <EditText
+            android:id="@+id/Bp3"
+            android:hint="BP3"
+            android:textColorHint="@color/gray"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:layout_width="90dp"
+            android:layout_height="40dp"
+            android:background="@color/white"
+            android:textColor="@color/black"
+            android:layout_margin="5dp"/>
+
+        <EditText
+            android:id="@+id/Bp4"
+            android:hint="BP4"
+            android:textColorHint="@color/gray"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:layout_width="90dp"
+            android:layout_height="40dp"
+            android:background="@color/white"
+            android:textColor="@color/black"
+            android:layout_margin="5dp"/>
+
+        <Button
+            android:id="@+id/button"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/secondary_green"/>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10px"
+            android:text="* recommended to update BP values every 24 hours"
+            android:textStyle="italic"
+            android:textSize="16dp"
+            android:textColor="@color/dark_blue"/>
+
+    </LinearLayout>
+
+</ScrollView>

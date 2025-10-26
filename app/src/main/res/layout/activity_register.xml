@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="140dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/logo"
+            android:adjustViewBounds="true"
+            android:maxWidth="185dp"
+            android:maxHeight="185dp"/>
+
+
+        <TextView
+            android:layout_marginLeft="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Health,\nOur Priority."
+            android:textSize="35dp"
+            android:textStyle="bold"
+            android:fontFamily="@font/custom_font"
+            android:textColor="@color/black"/>
+    </LinearLayout>
+
+    <!-- App Name -->
+    <!--    <TextView-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:text="Patient Health Tracker"-->
+    <!--        android:textStyle="bold"-->
+    <!--        android:textSize="30sp"-->
+    <!--        android:fontFamily="@font/custom_font"-->
+    <!--        android:layout_gravity="center"-->
+    <!--        android:textColor="@color/black" />-->
+
+    <!-- Register Heading -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="left"
+        android:text="Register"
+        android:textColor="@color/black"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Email Input -->
+    <EditText
+        android:id="@+id/registerEmailEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:hint="Enter Email"
+        android:inputType="textEmailAddress"
+        android:textSize="15sp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Password Input -->
+    <EditText
+        android:id="@+id/registerPasswordEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Enter Password"
+        android:inputType="textPassword"
+        android:textSize="15sp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Confirm Password Input -->
+    <EditText
+        android:id="@+id/registerConfirmPasswordEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Confirm Password"
+        android:inputType="textPassword"
+        android:textSize="15sp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Login Redirect -->
+    <TextView
+        android:id="@+id/loginTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Login here"
+        android:textColor="@android:color/holo_blue_dark"
+        android:paddingTop="10dp"
+        android:textSize="16sp"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_gravity="center_horizontal"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Push Button to Bottom -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Register Button -->
+    <Button
+        android:id="@+id/registerButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Register"
+        android:textSize="22sp"
+        android:fontFamily="@font/custom_font"
+        app:cornerRadius="20dp"
+        android:backgroundTint="@color/primary_blue"
+        android:textColor="@color/white"/>
+</LinearLayout>

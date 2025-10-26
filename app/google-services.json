@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929421740357",
+    "project_id": "healthtracker-25",
+    "storage_bucket": "healthtracker-25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929421740357:android:20df364f1e8b1f90c1162c",
+        "android_client_info": {
+          "package_name": "com.example.healthtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBF_FmNMU7C0SeQnHnz3fJ6LtqCh2O2Xcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

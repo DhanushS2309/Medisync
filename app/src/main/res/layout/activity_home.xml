@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/gradient_bg"
+    >
+
+    <!-- Header Section (Logo + Title) -->
+    <LinearLayout
+        android:id="@+id/head"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo"/>
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MediSync"
+            android:textStyle="bold"
+            android:fontFamily="@font/custom_font"
+            android:textSize="30sp"
+            android:textColor="@color/dark_blue"
+            android:paddingHorizontal="20dp"/>
+    </LinearLayout>
+
+    <!-- Logout Button -->
+    <Button
+        android:id="@+id/logoutButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/white"
+        android:text="Logout"
+        android:layout_marginTop="9dp"
+        android:fontFamily="@font/custom_font"
+        android:textColor="@color/black"
+        android:paddingHorizontal="15dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Empty TextView (Can be used to show messages) -->
+    <TextView
+        android:id="@+id/noPatientText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text=""
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/head"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- CardView for Patient Info -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:background="@android:color/white"
+        app:cardCornerRadius="30dp"
+        app:cardBackgroundColor="@color/fullbg"
+        android:padding="25dp"
+        app:layout_constraintTop_toBottomOf="@id/noPatientText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/buttonContainer">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:scaleType="fitCenter"
+            android:src="@drawable/moto"/>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Buttons Section (Bottom of Page) -->
+    <LinearLayout
+        android:id="@+id/buttonContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- View Patients Button -->
+        <Button
+            android:id="@+id/viewPatientsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Saved Patients"
+            android:textSize="15sp"
+            android:fontFamily="@font/custom_font"
+            android:backgroundTint="#29B6F6"
+            android:textColor="@android:color/white"
+            android:elevation="15sp"
+            android:paddingVertical="14dp"
+            android:letterSpacing="0.05"
+            android:layout_weight="1"/>
+
+        <!-- New Patient Button -->
+        <Button
+            android:id="@+id/newPatientButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="New Patient"
+            android:textSize="15sp"
+            android:fontFamily="@font/custom_font"
+            android:backgroundTint="@color/primary_blue"
+            android:textColor="@android:color/white"
+            android:elevation="8dp"
+            android:paddingVertical="14dp"
+            android:letterSpacing="0.05"
+            android:layout_weight="1"/>
+
+        <!-- About App Button -->
+        <Button
+            android:id="@+id/aboutAppbtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rate App"
+            android:textSize="15sp"
+            android:fontFamily="@font/custom_font"
+            android:backgroundTint="@color/black"
+            android:textColor="@android:color/white"
+            android:elevation="8dp"
+            android:paddingVertical="14dp"
+            android:letterSpacing="0.05"
+            android:layout_weight="1"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

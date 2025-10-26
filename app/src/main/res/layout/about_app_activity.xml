@@ -1,0 +1,126 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/gradient_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- About the App Section -->
+        <TextView
+            android:id="@+id/aboutAppText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About the App"
+            android:textSize="20sp"
+            android:textColor="#333333"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="8dp"
+            android:fontFamily="@font/custom_font"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MediSync is a real-time health monitoring app is designed to enhance patient care by providing continuous tracking of vital signs. It enables healthcare professionals to remotely monitor critical health parameters, ensuring timely medical intervention when needed. With instant alerts for abnormal readings, the app improves response times, reduces workload, and enhances patient safety. By offering seamless access to real-time health data, it helps optimize critical care management and extends monitoring capabilities beyond traditional hospital settings."
+            android:textSize="20sp"
+            android:textColor="#333333"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="8dp"
+            android:fontFamily="@font/custom_font" />
+
+        <!-- Feedback Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/gradient_background"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Feedback"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:paddingBottom="8dp"
+                android:fontFamily="@font/custom_font" />
+
+            <EditText
+                android:id="@+id/feedbackEditText"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:hint="Enter your feedback here"
+                android:background="@color/white"
+                android:textColor="@color/black"
+                android:textColorHint="@color/gray"
+                android:padding="10dp"
+                android:fontFamily="@font/custom_font" />
+
+            <Button
+                android:id="@+id/submitFeedbackButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Submit Feedback"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#4CAF50"
+                android:fontFamily="@font/custom_font" />
+        </LinearLayout>
+
+        <!-- Rating Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="20dp"
+            android:orientation="vertical"
+            android:background="@drawable/gradient_background"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rate the App"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:paddingBottom="8dp"
+                android:fontFamily="@font/custom_font" />
+
+            <!-- Selected Rating Display -->
+            <TextView
+                android:id="@+id/selectedRatingText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Selected Rating: 3"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:paddingBottom="8dp"
+                android:gravity="center"
+                android:fontFamily="@font/custom_font" />
+
+            <!-- SeekBar for Rating -->
+            <SeekBar
+                android:id="@+id/ratingSeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="4"
+                android:progress="2" />
+
+            <Button
+                android:id="@+id/submitRatingButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Submit Rating"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="@color/secondary_green"
+                android:fontFamily="@font/custom_font" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

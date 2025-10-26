@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/divider">
+
+    <!-- Patient ID -->
+    <EditText
+        android:id="@+id/patientIdEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Patient ID"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/rounded_input"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Device ID -->
+    <EditText
+        android:id="@+id/deviceIdEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Device ID"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/rounded_input"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Patient Name -->
+    <EditText
+        android:id="@+id/patientNameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Patient Name"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/rounded_input"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Patient Age (No Stepper) -->
+    <EditText
+        android:id="@+id/patientAgeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Patient Age"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/rounded_input"
+        android:layout_marginTop="10dp"
+        android:inputType="number"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Gender (Kept as EditText) -->
+    <Spinner
+        android:id="@+id/genderSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/rounded_input"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:spinnerMode="dropdown" />
+
+
+    <!-- Health Issue -->
+    <EditText
+        android:id="@+id/Health_Issue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Health Issue"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:background="@drawable/rounded_input"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Admitted Date -->
+    <EditText
+        android:id="@+id/dateTimEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Admitted Date"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:focusable="false"
+        android:clickable="true"
+        android:background="@drawable/rounded_input"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/darkgray"
+        android:fontFamily="@font/custom_font"/>
+
+    <!-- Save Button -->
+    <Button
+        android:id="@+id/saveButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/secondary_green"
+        android:gravity="center"
+        android:text="Save Patient Data"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/custom_font"/>
+</LinearLayout>

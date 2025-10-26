@@ -1,0 +1,220 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fillViewport="true"
+    android:background="@drawable/divider">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Patient Details Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp"
+            android:padding="16dp"
+            app:cardBackgroundColor="@color/fullbg">
+
+            <LinearLayout
+                android:paddingLeft="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PATIENT DETAILS"
+                    android:paddingBottom="10dp"
+                    android:gravity="center"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/custom_font"
+                    android:textColor="@color/black"/>
+
+                <!-- Patient Info -->
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/patientNameTextView"
+                    style="@style/PatientInfoStyle"
+                    android:text=" Name: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/patientAgeTextView"
+                    style="@style/PatientInfoStyle"
+                    android:text=" Age: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/patientGenderTextView"
+                    style="@style/PatientInfoStyle"
+                    android:text=" Gender: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/patientHealthIssueTextView"
+                    style="@style/PatientInfoStyle"
+                    android:text=" Health Issue: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/patientAdmittedDateTextView"
+                    style="@style/PatientInfoStyle"
+                    android:text=" Admitted Date: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/patientDeviceIdTextView"
+                    style="@style/PatientInfoStyle"
+                    android:text=" Device ID: "
+                    android:paddingBottom="10dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Sensor Readings Section -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp"
+            android:padding="16dp"
+
+            app:cardBackgroundColor="@color/fullbg">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="10dp">
+
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    style="@style/SensorStyle"
+                    android:text=" Biovital Metrics "
+                    android:paddingBottom="5dp"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/ecg"
+                    style="@style/SensorStyle"
+                    android:text=" ECG: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+
+                    android:id="@+id/oxygen"
+                    style="@style/SensorStyle"
+                    android:text=" Oxygen: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+
+                    android:id="@+id/pulserate"
+                    style="@style/SensorStyle"
+                    android:text=" Pulse Rate: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+
+                    android:id="@+id/temperature"
+                    style="@style/SensorStyle"
+                    android:text=" Temperature: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+
+                    android:id="@+id/Dbp"
+                    style="@style/SensorStyle"
+                    android:text=" Dbp: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/Sbp"
+                    style="@style/SensorStyle"
+                    android:text=" Sbp: "/>
+
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/map"
+                    style="@style/SensorStyle"
+                    android:text=" MAP: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/pp"
+                    style="@style/SensorStyle"
+                    android:text=" Pulse Pressure : "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/si"
+                    style="@style/SensorStyle"
+                    android:text=" SI: "/>
+
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/rpp"
+                    style="@style/SensorStyle"
+                    android:text=" RPP: "/>
+
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/co"
+                    style="@style/SensorStyle"
+                    android:text=" CO: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/svv"
+                    style="@style/SensorStyle"
+                    android:text=" SVV: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/svr"
+                    style="@style/SensorStyle"
+                    android:text=" SVR: "/>
+
+                <TextView
+                    android:fontFamily="@font/custom_font"
+                    android:id="@+id/hrv"
+                    style="@style/SensorStyle"
+                    android:text=" HRV: "/>
+
+                <TextView
+                android:fontFamily="@font/custom_font"
+                android:id="@+id/rr"
+                style="@style/SensorStyle"
+                android:text=" RR: "
+                android:paddingBottom="10dp"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <Button
+            android:fontFamily="@font/custom_font"
+            android:id="@+id/bpEntryButton"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:text="ADD BP"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/secondary_green"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"/>
+    </LinearLayout>
+</ScrollView>
